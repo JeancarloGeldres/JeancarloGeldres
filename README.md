@@ -19,6 +19,13 @@ Este espacio reúne progresivamente investigaciones, análisis económicos, meto
 
 Los repositorios incluirán documentación metodológica, fuentes de información y herramientas utilizadas, según corresponda.
 
+### Publicaciones de divulgación
+
+**[¿Adónde va el siguiente paciente? Dengue y acceso a la atención en Chulucanas](https://drive.google.com/file/d/13Jg1DvEXpyVb1hpL07PMP9pHmM7Z0Onj/view)**  
+Jeancarlo Geldres Vásquez · *Pulso CEL*, n.º 2 · Colegio de Economistas de Lima · diciembre de 2026 · desde la p. 13
+
+¿Qué ocurre cuando se ocupa la última cama y las lluvias interrumpen la ruta al hospital? A partir de nueve reportes de ocupación de la unidad de vigilancia clínica para dengue en Chulucanas, examino cómo coordinar el traslado y confirmar qué establecimiento recibirá al paciente. El caso retoma una de las inversiones de mi [estudio sobre ejecución presupuestaria hospitalaria en el Perú, 2021–2025](https://github.com/JeancarloGeldres/inversion-hospitalaria-peru-2021-2025).
+
 ## Vinculación profesional
 
 - Gerente general de ECOCAP Latinoamérica.
